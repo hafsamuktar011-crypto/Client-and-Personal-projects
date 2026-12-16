@@ -1,7 +1,7 @@
 what each folder do
-| Folder | Responsibility |
+| Folder                   | Responsibility |
 |---|---|
-| controller | Receives requests and sends responses |
-| route | Defines API endpoints |
-| service | Contains business logic |
-| validation | Checks incoming data |
+| controller               | Receives requests and sends responses |
+| route                    | Defines API endpoints |
+| service                  | Contains business logic |
+| validation               | Checks incoming data |
