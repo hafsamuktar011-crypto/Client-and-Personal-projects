@@ -5,3 +5,17 @@ what each folder do
 | route                    | Defines API endpoints |
 | service                  | Contains business logic |
 | validation               | Checks incoming data |
+
+
+| Module | Responsibility |
+|---|---|
+| auth | Login and authentication |
+| customer | Customer information |
+| product | Spare parts and inventory |
+| supplier | Supplier information |
+| sale | Sales transactions |
+| purchase | Stock purchases |
+| payment | Customer and supplier payments |
+| expense | Business expenses |
+| report | Sales, expenses, and profit reports |
+| user | Administrator and employee accounts |
