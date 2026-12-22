@@ -8,7 +8,6 @@ export const errorHandler = (err, req, res, next) => {
     };
     return 
     res.status(customError.statusCode).json({
-        success:false,
         message:customError.message
     })
 }
