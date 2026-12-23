@@ -1,6 +1,6 @@
 import express from 'express'
 
-export const mainRuote=express.Router()
-mainRuote.get('/',(req,res)=>{
+export const mainRoute=express.Router()
+mainRoute.get('/',(req,res)=>{
     res.send('Welcome to car spare parts management system')
-}
+})
