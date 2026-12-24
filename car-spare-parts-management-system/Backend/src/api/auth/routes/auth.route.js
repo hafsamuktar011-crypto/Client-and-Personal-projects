@@ -1,9 +1,9 @@
 import express from 'express'
 
 
-const router = express.Router();
+const Authrouter = express.Router();
 
-router.post("/login", login);
-router.post("/register", register);
+Authrouter.post("/login", login);
+Authrouter.post("/register", register);
 
-export default router;
+export default Authrouter;
