@@ -1,6 +1,4 @@
 import express from 'express'
-
+import authrouter from './auth.route.js'
 export const mainRoute=express.Router()
-mainRoute.get('/',(req,res)=>{
-    res.send('Welcome to car spare parts management system')
-})
+mainRoute.get('/',)
