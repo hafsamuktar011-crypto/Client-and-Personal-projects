@@ -2,6 +2,16 @@ import express from "express";
 import { login, register } from "../service/auth.service.js";
 import { createUserSchema } from "../validation/auth.validation.js";
 
-export loginUser = async (req, res) => {
-    
-}
+export const registerController = async (req, res, next) => {
+    try {
+        const { error } = createUserSchema.validate(req.body);
+        if (error) {
+            return res.status(400).json({ message: error.details[0].message });
+        }
+
+        const user = await register(req.body);
+        res.status(201).json({ message: "User registered successfully", user });
+    } catch (err) {
+        next(err);
+    }
+};
