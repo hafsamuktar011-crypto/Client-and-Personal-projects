@@ -19,5 +19,8 @@ const startserver=async()=>{
         app.listen(3000,()=>{
     console.log("server is starting http://localhost:3000")
 })
+    }catch(err){
+        console.error("Error connecting to the database:", err);
+        process.exit(1); // Exit the process with an error code
     }
 }
