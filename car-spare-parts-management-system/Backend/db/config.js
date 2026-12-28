@@ -2,6 +2,7 @@ import pg from 'pg';
 import dotenv from 'dotenv';
 dotenv.config()
 
+// Create a new pool instance with the database configuration
 const {pool}=pg
 const pool=new pool({
     host:process.env.DB_HOST,
