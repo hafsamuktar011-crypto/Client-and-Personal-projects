@@ -13,6 +13,11 @@ app.use(express.urlencoded({ extended: true }));
 
 app.get("/api",mainRuote)
 
-app.listen(3000,()=>{
+const startserver=async()=>{
+    try{
+        await pool.connect()
+        app.listen(3000,()=>{
     console.log("server is starting http://localhost:3000")
 })
+    }
+}
