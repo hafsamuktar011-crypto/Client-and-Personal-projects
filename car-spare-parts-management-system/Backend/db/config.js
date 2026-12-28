@@ -10,3 +10,4 @@ const pool=new pool({
     user:process.env.DB_USER,
     password:process.env.DB_PASSWORD
 })
+export default pool;
