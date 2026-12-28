@@ -1,7 +1,7 @@
 import express from 'express'
 import cors from 'cors';
 import pool from './db/config.js'
-import { mainRuote } from './src/routes/main.route';
+import {mainRoute}  from './src/routes/main.route.js';
 
 
 const app=express()
@@ -11,7 +11,7 @@ app.use(express.json())
 app.use(express.urlencoded({ extended: true }));
 
 
-app.get("/api",mainRuote)
+app.get("/api",mainRoute)
 
 const startserver=async()=>{
     try{
@@ -24,3 +24,5 @@ const startserver=async()=>{
         process.exit(1); // Exit the process with an error code
     }
 }
+
+startserver()
