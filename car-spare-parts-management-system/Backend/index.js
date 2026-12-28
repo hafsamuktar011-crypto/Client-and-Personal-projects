@@ -1,5 +1,6 @@
 import express from 'express'
 import cors from 'cors';
+import pool from './db/config.js'
 import { mainRuote } from './src/routes/main.route';
 
 
