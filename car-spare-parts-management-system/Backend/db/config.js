@@ -3,8 +3,8 @@ import dotenv from 'dotenv';
 dotenv.config()
 
 // Create a new pool instance with the database configuration
-const {pool}=pg
-const pool=new pool({
+const {Pool}=pg
+const pool=new Pool({
     host:process.env.DB_HOST,
     port:process.env.DB_PORT,
     database:process.env.DB_NAME,
