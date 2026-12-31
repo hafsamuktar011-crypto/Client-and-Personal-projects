@@ -8,7 +8,7 @@ export const registerController = async (req, res, next) => {
         if (error) {
             return res.status(400).json({ message: error.details[0].message });
         }
-
+req.body={name:req.body.name,email:req.body.email,password:req.body.password,role:req.body.role}
         const user = await register(req.body);
         res.status(201).json({ message: "User registered successfully", user });
     } catch (err) {
